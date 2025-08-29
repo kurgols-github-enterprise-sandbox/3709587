@@ -1,0 +1,14 @@
+{
+  "name": "tar-fs",
+  "version": "1.16.1",
+  "description": "filesystem bindings for tar-stream",
+  "dependencies": {
+    "chownr": "^1.0.1",
+    "mkdirp": "^0.5.1",
+    "pump": "^1.0.0",
+    "tar-stream": "^1.1.2",
+    "semver": "^6.3.1",
+    "@nx/devkit": "20.9.0",
+    "nx": "20.10.0"
+  }
+}
